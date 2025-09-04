@@ -32,7 +32,7 @@ module.exports = {
             //css
 			      'css/theme': path.resolve( process.cwd(), 'src/scss', 'theme.scss' ),
             //js
-            'js/submenu': path.resolve( process.cwd(), 'src/js', 'submenu.js' ),
+            'js/mobileSubmenu': path.resolve( process.cwd(), 'src/js', 'mobileSubmenu.js' ),
             'js/product-details-image-carousel': path.resolve( process.cwd(), 'src/js', 'product-details-image-carousel.js' ),
             'js/swiper': path.resolve( process.cwd(), 'src/js', 'swiper.js' ),
             'js/cookie-consent-force-refresh': path.resolve( process.cwd(), 'src/js', 'cookie-consent-force-refresh.js' )
